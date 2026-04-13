@@ -1,4 +1,4 @@
-# FASTLANDER
+# FASTLANDER - Make Landing Pages Fast.
 
 Allows Claude (Opus, Sonnet) to copy existing landing pages, and develop, edit them as per developers request.
 Download and provide landing page you want to copy as Single Page -> MHTML. -> inlcude assets and additional changes in the prompt, attach fastlander.md in the prompt aswell.
